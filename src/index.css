@@ -30,11 +30,11 @@
   }
 
   .btn-primary {
-    @apply flex-center gap-2 rounded-md bg-lighterDark px-5 py-2.5 text-sm font-medium text-white hover:bg-deepDark lg:text-lg;
+    @apply flex items-center justify-center gap-2 rounded-md bg-lighterDark px-5 py-2.5 text-sm font-medium text-white hover:bg-deepDark lg:text-lg;
   }
 
   .icon-btn {
-    @apply flex-center rounded-md bg-lighterDark p-1.5 font-medium text-white hover:bg-deepDark;
+    @apply flex items-center justify-center rounded-md bg-lighterDark p-1.5 font-medium text-white hover:bg-deepDark;
   }
 
   .card {
@@ -54,12 +54,11 @@
   }
 
   .post-avater {
-    @apply max-w-10 max-h-10 rounded-full lg:max-h-[58px] lg:max-w-[58px];
+    @apply max-h-10 max-w-10 rounded-full lg:max-h-[58px] lg:max-w-[58px];
   }
 
-  /* Action Modal */
   .action-modal-container {
-    @apply card absolute right-full top-6 min-w-[200px] divide-y divide-[#3F3F3F] py-2 [&>button]:py-2;
+    @apply absolute right-full top-6 min-w-[200px] divide-y divide-[#3F3F3F] rounded-md border border-[#3F3F3F] bg-mediumDark py-2 [&>button]:py-2;
   }
 
   .action-menu-item {
