@@ -1,10 +1,12 @@
-import Header from "../components/common/Header";
-
+import { Link } from "react-router-dom";
+import { useAuth } from "../hooks/useAuth";
 const HomePage = () => {
+  const { auth } = useAuth();
+  console.log(auth);
   return (
     <div>
-      <Header />
       <p>HomePage</p>
+      <Link to="/me">Go to profile page</Link>
     </div>
   );
 };

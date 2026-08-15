@@ -1,8 +1,11 @@
 import { useNavigate } from "react-router-dom";
 import LogoutIcon from "../../assets/icons/logout.svg";
+import { useAuth } from "../../hooks/useAuth";
 const LogOut = () => {
   const navigate = useNavigate();
+  const { setAuth } = useAuth();
   const handleLogut = () => {
+    setAuth({});
     navigate("/login");
   };
   return (

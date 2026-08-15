@@ -1,0 +1,10 @@
+import { useContext, useDebugValue } from "react";
+import AuthContext from "../context/Index";
+
+export const useAuth = () => {
+  const { auth } = useContext(AuthContext);
+  useDebugValue(auth, (auth) =>
+    auth?.user ? "User logged in" : "User Logged out",
+  );
+  return useContext(AuthContext);
+};

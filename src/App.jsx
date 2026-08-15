@@ -4,15 +4,18 @@ import LoginPage from "./pages/LoginPage";
 import NotFoundPage from "./pages/NotFoundPage";
 import ProfilePage from "./pages/ProfilePage";
 import RegistrationPage from "./pages/RegistrationPage";
+import PrivateRoutes from "./routes/PrivateRoutes";
 
 function App() {
   return (
     <>
       <Routes>
-        <Route element={<HomePage />} path="/"></Route>
+        <Route element={<PrivateRoutes />}>
+          <Route element={<HomePage />} path="/"></Route>
+          <Route element={<ProfilePage />} path="/me"></Route>
+        </Route>
         <Route element={<LoginPage />} path="/login"></Route>
         <Route element={<RegistrationPage />} path="/register"></Route>
-        <Route element={<ProfilePage />} path="/me"></Route>
         <Route element={<NotFoundPage />} path="*"></Route>
       </Routes>
     </>
